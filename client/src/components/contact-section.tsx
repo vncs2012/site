@@ -26,13 +26,13 @@ export default function ContactSection() {
               Confira meus projetos e contribuições open source
             </p>
             <a 
-              href="https://github.com/viniciusmiranda" 
+              href="https://github.com/vncs2012" 
               target="_blank" 
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border border-cyber-blue px-6 py-3 text-cyber-blue hover:bg-cyber-blue hover:text-cyber-dark transition-all duration-300 rounded font-semibold"
               data-testid="link-github"
             >
-              @viniciusmiranda
+              @vncs2012
               <ExternalLink className="w-4 h-4" />
             </a>
           </div>
@@ -65,14 +65,14 @@ export default function ContactSection() {
             OUTRAS FORMAS DE CONTATO
           </h3>
           
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 gap-6 ">
             {/* Email */}
             <div className="text-center group" data-testid="contact-email">
               <div className="text-3xl mb-3 text-cyber-green group-hover:text-cyber-blue transition-colors">
                 <Mail className="w-8 h-8 mx-auto cyber-glow" />
               </div>
               <div className="font-semibold text-cyber-green" data-testid="email-label">Email</div>
-              <div className="text-sm text-muted-foreground" data-testid="email-value">vinicius@dev.com</div>
+              <div className="text-sm text-muted-foreground" data-testid="email-value">vncs2012@gmail.com</div>
             </div>
 
             {/* LinkedIn */}
@@ -81,17 +81,17 @@ export default function ContactSection() {
                 <Linkedin className="w-8 h-8 mx-auto cyber-glow" />
               </div>
               <div className="font-semibold text-cyber-blue" data-testid="linkedin-label">LinkedIn</div>
-              <div className="text-sm text-muted-foreground" data-testid="linkedin-value">/in/viniciusmiranda</div>
+              <div className="text-sm text-muted-foreground" data-testid="linkedin-value">/in/vncs</div>
             </div>
 
             {/* WhatsApp */}
-            <div className="text-center group" data-testid="contact-whatsapp">
+            {/* <div className="text-center group" data-testid="contact-whatsapp">
               <div className="text-3xl mb-3 text-cyber-green group-hover:text-cyber-orange transition-colors">
                 <MessageCircle className="w-8 h-8 mx-auto cyber-glow" />
               </div>
               <div className="font-semibold text-cyber-green" data-testid="whatsapp-label">WhatsApp</div>
               <div className="text-sm text-muted-foreground" data-testid="whatsapp-value">+55 (11) 99999-9999</div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

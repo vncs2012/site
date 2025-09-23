@@ -56,7 +56,7 @@ export default function Home() {
       <CyberpunkNavigation />
       <HeroSection />
       <AboutSection />
-      <ProjectsSection />
+      {/* <ProjectsSection /> */}
       <ContactSection />
       <CyberpunkFooter />
     </div>

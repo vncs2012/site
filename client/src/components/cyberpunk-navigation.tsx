@@ -9,7 +9,7 @@ export default function CyberpunkNavigation() {
       <div className="container mx-auto px-6 py-4">
         <div className="flex justify-between items-center">
           <div className="text-cyber-blue font-orbitron font-bold text-xl neon-text" data-testid="logo">
-            VM.DEV
+            VINICIUSMIRANDA.DEV
           </div>
           
           {/* Desktop Navigation */}
@@ -28,13 +28,13 @@ export default function CyberpunkNavigation() {
             >
               SOBRE
             </a>
-            <a 
+            {/* <a 
               href="#projetos" 
               className="text-foreground hover:text-cyber-pink transition-colors duration-300 font-medium"
               data-testid="nav-projetos"
             >
               PROJETOS
-            </a>
+            </a> */}
             <a 
               href="#contato" 
               className="text-foreground hover:text-cyber-pink transition-colors duration-300 font-medium"
