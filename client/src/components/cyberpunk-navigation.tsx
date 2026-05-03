@@ -48,6 +48,9 @@ export default function CyberpunkNavigation() {
           <button 
             className="md:hidden text-cyber-blue"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-navigation"
             data-testid="mobile-menu-toggle"
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -56,7 +59,7 @@ export default function CyberpunkNavigation() {
         
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 border-t border-cyber-blue/30">
+          <div id="mobile-navigation" className="md:hidden mt-4 pb-4 border-t border-cyber-blue/30">
             <div className="flex flex-col space-y-3 mt-4">
               <a 
                 href="#inicio" 
@@ -73,14 +76,6 @@ export default function CyberpunkNavigation() {
                 data-testid="mobile-nav-sobre"
               >
                 SOBRE
-              </a>
-              <a 
-                href="#projetos" 
-                className="text-foreground hover:text-cyber-pink transition-colors duration-300 font-medium"
-                onClick={() => setIsMobileMenuOpen(false)}
-                data-testid="mobile-nav-projetos"
-              >
-                PROJETOS
               </a>
               <a 
                 href="#contato" 

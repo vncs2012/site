@@ -1,4 +1,4 @@
-import { Github, Instagram, Mail, Linkedin, MessageCircle, ExternalLink } from "lucide-react";
+import { Github, Instagram, Mail, Linkedin, ExternalLink } from "lucide-react";
 
 export default function ContactSection() {
   return (
@@ -72,7 +72,13 @@ export default function ContactSection() {
                 <Mail className="w-8 h-8 mx-auto cyber-glow" />
               </div>
               <div className="font-semibold text-cyber-green" data-testid="email-label">Email</div>
-              <div className="text-sm text-muted-foreground" data-testid="email-value">vncs2012@gmail.com</div>
+              <a
+                href="mailto:vncs2012@gmail.com"
+                className="text-sm text-muted-foreground hover:text-cyber-green transition-colors"
+                data-testid="email-value"
+              >
+                vncs2012@gmail.com
+              </a>
             </div>
 
             {/* LinkedIn */}
@@ -81,7 +87,15 @@ export default function ContactSection() {
                 <Linkedin className="w-8 h-8 mx-auto cyber-glow" />
               </div>
               <div className="font-semibold text-cyber-blue" data-testid="linkedin-label">LinkedIn</div>
-              <div className="text-sm text-muted-foreground" data-testid="linkedin-value">/in/vncs</div>
+              <a
+                href="https://www.linkedin.com/in/vncs"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-muted-foreground hover:text-cyber-blue transition-colors"
+                data-testid="linkedin-value"
+              >
+                /in/vncs
+              </a>
             </div>
 
             {/* WhatsApp */}
