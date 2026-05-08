@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import CyberpunkNavigation from "@/components/cyberpunk-navigation";
 import HeroSection from "@/components/hero-section";
 import AboutSection from "@/components/about-section";
@@ -8,11 +8,13 @@ import CyberpunkFooter from "@/components/cyberpunk-footer";
 import ParticlesBackground from "@/components/particles-background";
 
 export default function Home() {
+  const [navSolid, setNavSolid] = useState(false);
+
   useEffect(() => {
     // Smooth scrolling for navigation links
     const handleAnchorClick = (e: Event) => {
-      const target = e.target as HTMLAnchorElement;
-      if (target.getAttribute('href')?.startsWith('#')) {
+      const target = (e.target as HTMLElement).closest('a');
+      if (target?.getAttribute('href')?.startsWith('#')) {
         e.preventDefault();
         const targetElement = document.querySelector(target.getAttribute('href')!);
         if (targetElement) {
@@ -28,14 +30,7 @@ export default function Home() {
 
     // Navbar background on scroll
     const handleScroll = () => {
-      const nav = document.querySelector('nav');
-      if (nav) {
-        if (window.scrollY > 50) {
-          nav.style.backgroundColor = 'rgba(10, 10, 10, 0.95)';
-        } else {
-          nav.style.backgroundColor = 'rgba(10, 10, 10, 0.8)';
-        }
-      }
+      setNavSolid(window.scrollY > 50);
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -53,10 +48,10 @@ export default function Home() {
       {/* Matrix Grid Background */}
       <div className="matrix-bg fixed inset-0 opacity-20 z-0"></div>
       
-      <CyberpunkNavigation />
+      <CyberpunkNavigation navSolid={navSolid} />
       <HeroSection />
       <AboutSection />
-      {/* <ProjectsSection /> */}
+      <ProjectsSection />
       <ContactSection />
       <CyberpunkFooter />
     </div>

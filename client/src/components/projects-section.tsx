@@ -5,7 +5,7 @@ export default function ProjectsSection() {
     {
       id: 1,
       title: "E-COMMERCE PLATFORM",
-      description: "Plataforma completa de e-commerce com React, Node.js e design responsivo.",
+      description: "Rearquitetura de loja virtual com foco em desempenho de catálogo e checkout.",
       image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
       tags: ["React", "Node.js", "MongoDB"],
       color: "cyber-blue"
@@ -13,7 +13,7 @@ export default function ProjectsSection() {
     {
       id: 2,
       title: "MOBILE APP",
-      description: "Aplicativo mobile híbrido com design moderno e funcionalidades avançadas.",
+      description: "Aplicativo de operação com integrações em tempo real e sincronização offline-first.",
       image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
       tags: ["React Native", "TypeScript", "Firebase"],
       color: "cyber-green"
@@ -21,7 +21,7 @@ export default function ProjectsSection() {
     {
       id: 3,
       title: "ANALYTICS DASHBOARD",
-      description: "Dashboard de analytics com visualizações interativas e relatórios em tempo real.",
+      description: "Painel analítico com ETL automatizado e indicadores operacionais para tomada de decisão.",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
       tags: ["Vue.js", "D3.js", "Python"],
       color: "cyber-pink"
@@ -33,7 +33,7 @@ export default function ProjectsSection() {
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16">
           <h2 className="font-orbitron font-bold text-4xl md:text-5xl mb-4 text-cyber-green neon-text" data-testid="projects-title">
-            PROJETOS
+            ESTUDOS DE CASO
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-cyber-green to-cyber-blue mx-auto"></div>
         </div>
@@ -73,7 +73,7 @@ export default function ProjectsSection() {
                   className={`text-${project.color} hover:text-cyber-pink transition-colors flex items-center gap-1`}
                   data-testid={`project-button-${project.id}`}
                 >
-                  Ver Projeto <ArrowRight className="w-4 h-4" />
+                  Ver caso <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
             </div>
